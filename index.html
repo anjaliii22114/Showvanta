@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Showvanta | Digital Marketing &amp; Media Agency – Get a Free Strategy Call</title>
+<meta name="description" content="Showvanta helps businesses grow with Google Ads, social media, SEO and video content. Book a free strategy call today.">
+
+<!-- ====== GOOGLE ADS / ANALYTICS TAG: yahan apna gtag.js code paste karein ======
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-XXXXXXXXX');
+</script>
+=================================================================== -->
+
+<style>
+:root{
+  --bg:#ffffff; --ink:#0f172a; --muted:#5b6478; --line:#e6e9f0;
+  --brand:#5b3df5; --brand-2:#8b5cf6; --accent:#ff7a45; --soft:#f5f3ff; --dark:#0b1020;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);line-height:1.6;background:var(--bg)}
+img,svg{max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:12px;font-weight:700;font-size:16px;border:0;cursor:pointer;transition:.2s}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 24px rgba(91,61,245,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(91,61,245,.45)}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;letter-spacing:-.5px}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:18px}
+.logo span b{color:var(--brand)}
+.nav-links{display:flex;gap:28px;font-weight:600;font-size:15px;color:var(--muted)}
+.nav-links a:hover{color:var(--brand)}
+.nav .btn{padding:10px 20px;font-size:15px}
+@media(max-width:860px){.nav-links{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1000px 500px at 85% -10%,#ede9fe 0,transparent 60%),radial-gradient(800px 400px at -10% 10%,#ffe9df 0,transparent 55%),#fff;padding:64px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--soft);color:var(--brand);padding:7px 14px;border-radius:99px;font-size:13px;font-weight:700;margin-bottom:18px}
+.badge i{width:8px;height:8px;border-radius:50%;background:#22c55e;display:inline-block}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-1.5px;font-weight:800}
+h1 em{font-style:normal;background:linear-gradient(135deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:19px;color:var(--muted);margin:20px 0 28px;max-width:560px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.checks{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;font-size:14px;color:var(--muted);font-weight:600}
+.checks span::before{content:"✓";color:#16a34a;font-weight:800;margin-right:6px}
+
+/* form card */
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 20px 60px rgba(15,23,42,.10)}
+.card h3{font-size:22px;letter-spacing:-.3px}
+.card .sub{color:var(--muted);font-size:14px;margin:4px 0 18px}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1px solid #d5dae5;border-radius:10px;font:inherit;font-size:15px;background:#fff;transition:.15s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--brand);box-shadow:0 0 0 3px rgba(91,61,245,.15)}
+.consent{display:flex;gap:8px;font-size:12px;color:var(--muted);margin:6px 0 14px;align-items:flex-start}
+.consent input{margin-top:3px}
+.consent a{color:var(--brand);text-decoration:underline}
+.card .btn{width:100%}
+.form-ok{display:none;text-align:center;padding:24px 8px}
+.form-ok .tick{width:56px;height:56px;border-radius:50%;background:#dcfce7;color:#16a34a;display:grid;place-items:center;font-size:28px;margin:0 auto 12px}
+.hp{position:absolute;left:-9999px}
+@media(max-width:920px){.hero-grid{grid-template-columns:1fr}}
+
+/* sections */
+section{padding:80px 0}
+.eyebrow{color:var(--brand);font-weight:800;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+.sec-title{font-size:clamp(28px,4vw,40px);letter-spacing:-1px;line-height:1.15;margin:10px 0 14px;font-weight:800}
+.sec-sub{color:var(--muted);font-size:18px;max-width:640px}
+.center{text-align:center}.center .sec-sub{margin:0 auto}
+
+.strip{background:var(--dark);color:#fff;padding:34px 0}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.strip b{display:block;font-size:20px;margin-bottom:2px}
+.strip span{font-size:14px;color:#aab3c8}
+@media(max-width:760px){.strip-grid{grid-template-columns:1fr 1fr}}
+
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;transition:.25s}
+.svc:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(91,61,245,.12);border-color:#d8d0ff}
+.ico{width:52px;height:52px;border-radius:14px;background:var(--soft);display:grid;place-items:center;font-size:26px;margin-bottom:16px}
+.svc h3{font-size:19px;margin-bottom:8px}
+.svc p{color:var(--muted);font-size:15px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr}}
+
+.alt{background:#fafafc}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px;counter-reset:s}
+.step{position:relative;padding:26px;background:#fff;border:1px solid var(--line);border-radius:18px}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;margin-bottom:14px}
+.step h4{font-size:17px;margin-bottom:6px}.step p{font-size:14.5px;color:var(--muted)}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+.why{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.why ul{list-style:none;margin-top:24px;display:grid;gap:16px}
+.why li{display:flex;gap:14px}
+.why li i{flex:none;width:26px;height:26px;border-radius:50%;background:#dcfce7;color:#16a34a;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:14px;margin-top:2px}
+.why li b{display:block}.why li span{color:var(--muted);font-size:15px}
+.panel{background:linear-gradient(160deg,var(--dark),#1e1b4b);border-radius:24px;padding:36px;color:#fff}
+.panel h3{font-size:24px;margin-bottom:8px}.panel p{color:#c7cbe0;margin-bottom:22px}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mini div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:16px}
+.mini b{display:block;font-size:15px}.mini span{font-size:13px;color:#aab3c8}
+@media(max-width:900px){.why{grid-template-columns:1fr}}
+
+/* faq */
+.faq{max-width:780px;margin:44px auto 0}
+details{border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px;background:#fff}
+summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;color:var(--brand);line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:10px;font-size:15.5px}
+
+/* cta */
+.cta{background:linear-gradient(135deg,var(--brand),#7c3aed 60%,var(--accent));color:#fff;border-radius:28px;padding:56px 32px;text-align:center}
+.cta h2{font-size:clamp(28px,4vw,40px);letter-spacing:-1px;margin-bottom:10px}
+.cta p{opacity:.92;font-size:18px;margin-bottom:26px}
+.cta .btn{background:#fff;color:var(--brand)}
+
+/* footer */
+footer{background:var(--dark);color:#aab3c8;padding:56px 0 28px;margin-top:80px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h5{color:#fff;margin-bottom:14px;font-size:15px}
+footer ul{list-style:none;display:grid;gap:9px;font-size:14.5px}
+footer a:hover{color:#fff}
+.disclaimer{margin-top:36px;padding:20px 22px;border:1px solid rgba(255,255,255,.12);border-radius:14px;font-size:12.5px;line-height:1.7;background:rgba(255,255,255,.03)}
+.disclaimer b{color:#fff}
+.copy{margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
+@media(max-width:760px){.f-grid{grid-template-columns:1fr}}
+
+/* sticky mobile CTA */
+.mcta{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px;background:#fff;border-top:1px solid var(--line);gap:10px}
+.mcta .btn{flex:1;padding:12px}
+@media(max-width:760px){.mcta{display:flex}footer{padding-bottom:90px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo"><div class="logo-mark">S</div><span>Show<b>vanta</b></span></a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#process">How It Works</a>
+      <a href="#why">Why Us</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a href="#contact" class="btn btn-primary">Free Strategy Call</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="badge"><i></i> Now onboarding new clients</div>
+      <h1>Grow your brand with <em>smart digital marketing</em> that you can measure.</h1>
+      <p class="lead">Showvanta plans, runs and optimises your Google Ads, social media, SEO and video content — with clear reporting, so you always know where your budget is going.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">Get Free Strategy Call →</a>
+        <a href="#services" class="btn btn-ghost">See Our Services</a>
+      </div>
+      <div class="checks">
+        <span>Free consultation</span>
+        <span>Transparent reporting</span>
+        <span>No long-term lock-in</span>
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <div class="card" id="contact">
+      <div id="formBox">
+        <h3>Book your free strategy call</h3>
+        <p class="sub">Tell us a little about your business. We’ll reply within 1 business day.</p>
+        <form id="leadForm" novalidate>
+          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off">
+          <div class="field"><label for="name">Full name *</label><input id="name" name="name" type="text" placeholder="Your name" required></div>
+          <div class="field"><label for="phone">Phone / WhatsApp *</label><input id="phone" name="phone" type="tel" placeholder="+91 98765 43210" required></div>
+          <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" placeholder="you@company.com" required></div>
+          <div class="field"><label for="svc">I’m interested in</label>
+            <select id="svc" name="service">
+              <option>Google Ads / Performance Marketing</option>
+              <option>Social Media Marketing</option>
+              <option>SEO &amp; Content</option>
+              <option>Video &amp; Creative Production</option>
+              <option>Not sure – need guidance</option>
+            </select>
+          </div>
+          <label class="consent"><input type="checkbox" id="agree" required>
+            <span>I agree to be contacted by Showvanta and accept the <a href="privacy.html" target="_blank">Privacy Policy</a> and <a href="terms.html" target="_blank">Terms &amp; Conditions</a>.</span>
+          </label>
+          <button class="btn btn-primary" type="submit">Request Free Call</button>
+        </form>
+      </div>
+      <div class="form-ok" id="formOk">
+        <div class="tick">✓</div>
+        <h3>Thank you!</h3>
+        <p class="sub">Your request has been received. Our team will contact you shortly.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TRUST STRIP -->
+<div class="strip">
+  <div class="wrap strip-grid">
+    <div><b>Strategy-first</b><span>Plan before spend</span></div>
+    <div><b>Full-funnel</b><span>Ads, SEO, social &amp; video</span></div>
+    <div><b>Clear reports</b><span>Know every rupee’s role</span></div>
+    <div><b>Dedicated support</b><span>Real people, quick replies</span></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap center">
+    <div class="eyebrow">What we do</div>
+    <h2 class="sec-title">Everything your brand needs to get noticed online</h2>
+    <p class="sec-sub">One team for your complete digital presence — from the first click to the final conversion.</p>
+    <div class="grid3" style="text-align:left">
+      <div class="svc"><div class="ico">🎯</div><h3>Google Ads Management</h3><p>Search, Display, YouTube and Performance Max campaigns built around your goals, with ongoing keyword, ad and bid optimisation.</p></div>
+      <div class="svc"><div class="ico">📱</div><h3>Social Media Marketing</h3><p>Content calendars, creatives and paid social on Instagram, Facebook and LinkedIn to build audience and engagement.</p></div>
+      <div class="svc"><div class="ico">🔍</div><h3>SEO &amp; Content</h3><p>Technical fixes, on-page optimisation and useful content that helps people find you organically over time.</p></div>
+      <div class="svc"><div class="ico">🎬</div><h3>Video &amp; Creative</h3><p>Reels, product videos, ad creatives and brand visuals designed to stop the scroll and tell your story.</p></div>
+      <div class="svc"><div class="ico">🌐</div><h3>Landing Pages &amp; Websites</h3><p>Fast, mobile-friendly pages designed to turn visitors into enquiries, with tracking set up properly.</p></div>
+      <div class="svc"><div class="ico">📊</div><h3>Analytics &amp; Reporting</h3><p>Conversion tracking and easy dashboards so you can see what’s working and where to improve.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="alt">
+  <div class="wrap center">
+    <div class="eyebrow">How it works</div>
+    <h2 class="sec-title">A simple 4-step process</h2>
+    <p class="sec-sub">No confusion, no jargon. Here’s what working with Showvanta looks like.</p>
+    <div class="steps" style="text-align:left">
+      <div class="step"><h4>Free Discovery Call</h4><p>We understand your business, audience, budget and goals.</p></div>
+      <div class="step"><h4>Custom Strategy</h4><p>You get a clear plan covering channels, creatives and timelines.</p></div>
+      <div class="step"><h4>Launch &amp; Optimise</h4><p>We go live, monitor performance and keep improving week by week.</p></div>
+      <div class="step"><h4>Report &amp; Scale</h4><p>Regular reports show progress so we can scale what works.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="wrap why">
+    <div>
+      <div class="eyebrow">Why Showvanta</div>
+      <h2 class="sec-title">Marketing that’s honest, focused and built around you</h2>
+      <ul>
+        <li><i>✓</i><div><b>Transparent approach</b><span>You always know what we’re doing, why, and how your budget is used.</span></div></li>
+        <li><i>✓</i><div><b>Data-driven decisions</b><span>Every campaign is tracked and tuned using real performance data.</span></div></li>
+        <li><i>✓</i><div><b>Creative + performance under one roof</b><span>Great visuals and smart targeting work best together.</span></div></li>
+        <li><i>✓</i><div><b>Flexible engagement</b><span>Choose the services you need — no unnecessary add-ons.</span></div></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>What you get in your free call</h3>
+      <p>30 minutes with a marketing specialist — no pressure, no obligation.</p>
+      <div class="mini">
+        <div><b>Quick audit</b><span>Review of your current online presence</span></div>
+        <div><b>Channel advice</b><span>Where to focus your budget first</span></div>
+        <div><b>Growth ideas</b><span>Practical next steps for your brand</span></div>
+        <div><b>Clear pricing</b><span>Honest quote for your requirements</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="alt">
+  <div class="wrap center">
+    <div class="eyebrow">FAQ</div>
+    <h2 class="sec-title">Questions? We’ve got answers.</h2>
+    <div class="faq" style="text-align:left">
+      <details><summary>Is the strategy call really free?</summary><p>Yes. The initial consultation is free and carries no obligation to hire us.</p></details>
+      <details><summary>How soon will I see results?</summary><p>It depends on your industry, competition, budget and offer. Paid ads can start generating traffic quickly, while SEO and brand building take more time. We’ll set realistic expectations during your call — we don’t promise guaranteed results.</p></details>
+      <details><summary>What budget do I need?</summary><p>It varies by goals and platforms. We’ll recommend a plan that fits your business after understanding your needs. Ad spend paid to platforms like Google is separate from our service fees.</p></details>
+      <details><summary>Do I get access to my ad accounts and reports?</summary><p>Yes. Your accounts remain yours, and we share regular, easy-to-read reports.</p></details>
+      <details><summary>Is there a long-term contract?</summary><p>Engagement terms are discussed upfront and detailed in our <a href="terms.html" style="color:var(--brand);text-decoration:underline">Terms &amp; Conditions</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section style="padding-bottom:0">
+  <div class="wrap">
+    <div class="cta">
+      <h2>Ready to grow with Showvanta?</h2>
+      <p>Book your free strategy call and get a clear plan for your business.</p>
+      <a href="#contact" class="btn">Book Free Call →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a href="#top" class="logo" style="color:#fff"><div class="logo-mark">S</div><span>Show<b style="color:#a78bfa">vanta</b></span></a>
+        <p style="margin-top:14px;font-size:14.5px;max-width:320px">A digital marketing &amp; media agency helping businesses build visibility and generate quality enquiries online.</p>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">How It Works</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Legal &amp; Contact</h5>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          <!-- apni details daalein -->
+          <li>Email: <a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a></li>
+          <li>Phone: +91 XXXXX XXXXX</li>
+          <li>Address: [Your Business Address, City, State, India]</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="disclaimer">
+      <b>Disclaimer:</b> The information on this website is for general informational purposes only. Showvanta provides digital marketing and media services; results depend on many factors including industry, competition, budget, offer quality and market conditions, and <b>no specific results, rankings, leads or sales are guaranteed</b>. Showvanta is an independent agency and is not affiliated with, endorsed by or sponsored by Google, Meta or any other platform mentioned. All trademarks and brand names belong to their respective owners. Ad spend paid to advertising platforms is separate from Showvanta service fees. By submitting your details, you consent to be contacted regarding your enquiry. Please read our <a href="privacy.html" style="text-decoration:underline">Privacy Policy</a> and <a href="terms.html" style="text-decoration:underline">Terms &amp; Conditions</a> for more information.
+    </div>
+
+    <div class="copy">
+      <span>© <span id="yr">2026</span> Showvanta. All rights reserved.</span>
+      <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="mcta">
+  <a class="btn btn-ghost" href="tel:+910000000000">📞 Call</a>
+  <a class="btn btn-primary" href="#contact">Free Strategy Call</a>
+</div>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+var form = document.getElementById('leadForm');
+form.addEventListener('submit', function(e){
+  e.preventDefault();
+  if(form.website.value) return; // honeypot
+  var name = form.name.value.trim(), phone = form.phone.value.trim(), email = form.email.value.trim();
+  if(name.length < 2) return alert('Please enter your name.');
+  if(!/^[+()\d\s-]{8,16}$/.test(phone)) return alert('Please enter a valid phone number.');
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return alert('Please enter a valid email.');
+  if(!document.getElementById('agree').checked) return alert('Please accept the Privacy Policy and Terms.');
+
+  /* ====== YAHAN APNA BACKEND / FORM SERVICE JODEIN ======
+     Example (Formspree / Google Apps Script / apna API):
+     fetch('https://formspree.io/f/XXXXXXX', {method:'POST', headers:{'Accept':'application/json'}, body:new FormData(form)});
+  ======================================================== */
+
+  /* Google Ads conversion event (apna ID/label daalein):
+     gtag('event','conversion',{'send_to':'AW-XXXXXXXXX/XXXXXXXX'}); */
+
+  document.getElementById('formBox').style.display='none';
+  document.getElementById('formOk').style.display='block';
+});
+</script>
+</body>
+</html>
